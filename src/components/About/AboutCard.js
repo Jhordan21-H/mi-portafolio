@@ -8,37 +8,36 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Hi everyone! I’m <span className="purple">Soumyajit Behera</span>{" "}
-            from <span className="purple">Bhubaneswar, India</span>.
+            ¡Hola a todos! Soy <span className="purple">Jhordan Huaman</span>{" "}
+            de <span className="purple">Huancayo, Perú</span>.
             <br />
-            I’m currently working as a{" "}
-            <span className="purple">Software Developer</span> at{" "}
-            <span className="purple">Juspay</span>.
-            <br />I hold an Integrated M.Sc. (IMSc) in{" "}
-            <span className="purple">Mathematics and Computing</span> from{" "}
-            <span className="purple">BIT Mesra</span>.
+            Actualmente soy estudiante de{" "}
+            <span className="purple">Ingeniería de Sistemas</span> en la{" "}
+            <span className="purple">Universidad Nacional del Centro del Perú (UNCP)</span>.
+            <br />
+            Me apasiona el desarrollo web Full-Stack y la creación de aplicaciones móviles, enfocándome en construir herramientas de gestión logística y explorar la integración de IA.
             <br />
             <br />
-            Outside of coding, I love engaging in activities that keep me
-            creative and inspired:
+            Además de programar, me encanta realizar actividades que me mantienen
+            creativo y motivado:
           </p>
 
           <ul>
             <li className="about-activity">
-              <ImPointRight /> Playing Games 🎮
+              <ImPointRight /> Jugar al baloncesto 
             </li>
             <li className="about-activity">
-              <ImPointRight /> Writing Tech Blogs ✍️
+              <ImPointRight /> Editar Videos y  contenido
             </li>
             <li className="about-activity">
-              <ImPointRight /> Traveling and Exploring New Places 🌍
+              <ImPointRight /> Asesorias personalizadas para empresas 
             </li>
           </ul>
 
           <p style={{ color: "rgb(155 126 172)" }}>
-            "Strive to build things that make a difference!"{" "}
+            "La tecnología es mejor cuando optimiza la vida de las personas."{" "}
           </p>
-          <footer className="blockquote-footer">Soumyajit</footer>
+          <footer className="blockquote-footer">Jhordan</footer>
         </blockquote>
       </Card.Body>
     </Card>

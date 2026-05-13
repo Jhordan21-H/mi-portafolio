@@ -12,14 +12,14 @@ function Github() {
       }}
     >
       <h1 className="project-heading pb-4" style={{ paddingBottom: "20px" }}>
-        Days I <strong className="purple">Code</strong>
+        Días que <strong className="purple">Programo</strong>
       </h1>
       <GitHubCalendar
-        username="soumyajit4419"
-        blockSize={30}
-        blockMargin={10}
-        color="#c084f5"
-        fontSize={20}
+        username="Jhordan21-H" // ⚠️ CAMBIA ESTO por tu usuario real
+        blockSize={15} // Sugerencia: Bajé el tamaño a 15 para que quepa mejor en móviles
+        blockMargin={5}
+        color="#c084f5" // Mantiene el tono morado de la plantilla
+        fontSize={16}
       />
     </Row>
   );

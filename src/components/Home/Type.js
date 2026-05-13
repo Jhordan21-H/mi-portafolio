@@ -6,10 +6,10 @@ function Type() {
     <Typewriter
       options={{
         strings: [
-          "Software Developer",
+          "Ingenieria de Sistemas",
           "Freelancer",
-          "MERN Stack Developer",
-          "Open Source Contributor",
+          "Redes y Tecnologías de Información",
+          "Programador Junior",
         ],
         autoStart: true,
         loop: true,
